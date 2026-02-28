@@ -1,0 +1,12 @@
+{
+  "start_url": "https://yuedu.163.com/",
+  "sub_domain": "https://*.yuedu.163.com/*",
+  "source_pattern": "https://yuedu.163.com/source\\.*",
+  "xpaths": {
+    "配置说明": "start_url是爬虫入口网址sub_domain是跟url的子域名（可选，可能影响结果，未测试）source_pattern是静态资源页地址xpath数量任意，可继续添加，使用时请删掉本行文本",
+    "title": "//*[@id=\"identify\"]/div/h3/em/text()",
+    "content": "//*[@id=\"identify\"]/div/div[1]/text()",
+    "author": "//*[@id=\"identify\"]/div/h3/span/a/text()",
+    "count": "//*[@id=\"page-163-com\"]/div[2]/div[3]/div/div[2]/div/table/tbody/tr[2]/td[2]/text()"
+  }
+}
